@@ -1,0 +1,18 @@
+# mediamtx.yml
+# This is a basic configuration for MediaMTX
+# For full options, refer to the MediaMTX documentation: https://github.com/bluenviron/mediamtx
+
+# RTSP server configuration
+rtspAddress: :8554
+rtspEncryption: "no"
+rtspTransports: [tcp, udp]
+
+# Path configurations - MediaMTX will accept incoming streams on these paths.
+# Each camera has a main stream (original video) and a sub stream (MJPEG, 1fps, low resolution).
+paths:
+  camera1/main: {}
+  camera1/sub: {}
+
+  # Add more cameras by following the same pattern:
+  # camera2/main: {}
+  # camera2/sub: {}
